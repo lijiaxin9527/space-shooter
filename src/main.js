@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 
+// 星际狙击 v1.1 — 扫掠碰撞版
 const W = 480, H = 720;
 
 // 不用物理引擎：Container 的 body 在此环境不可靠，
